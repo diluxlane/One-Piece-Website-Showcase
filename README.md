@@ -56,4 +56,4 @@ This repository is a public showcase of the project, presenting its digital expe
 
 - Adapted from the original work by Gireesh Kumar Reddy, credited. Reuse permission was given by the original author and does not replace any third-party rights.
 - This is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by the ONE PIECE rights holders. All related names, characters, artwork and imagery belong to their respective owners.
-- Presentation and management: Dilux Lane / Zyberlane.
+- Presentation and management: Zyberlane.
